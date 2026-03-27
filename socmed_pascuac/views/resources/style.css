@@ -1,0 +1,259 @@
+
+body{
+    background-color:#f0f2f5;
+    font-family: 'Poppins';
+}
+.input-form{
+    background-color:#ffffff;
+    width: 400px;
+    margin: 5em auto;
+    padding: 2em;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+    max-width: 400px;
+    margin: 0 auto;    
+    margin-top: 5vh;
+}
+input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+input:focus{
+    border-color: #1877f2;
+    box-shadow: 0 0 0 2px rgba(24,119,242,0.2);
+}
+label{
+    font-size: .8em;
+    color: #ffffff;
+    margin: .5em;
+}
+input[type='submit']{
+    background-color: #1877f2;
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+input[type='submit']:hover{
+    background-color:#166fe5;
+}
+label{
+    display: block;
+    text-align: left;
+    font-size: 13px;
+    color: #606770;
+    margin-top: 10px;
+}
+.alert{
+    background-color: #ffe6e6;
+    color: #d8000c;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+.title{
+    font-size: 24px;
+    color: #1877f2;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.navbar{
+    width: 100%;
+    background-color:#ffffff;  
+    max-height: 52px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.right-link{
+    width: 30%;
+    margin-left: auto;
+}
+li{
+    display:inline-block;
+    padding: 1em;
+}
+.right-link a{
+    text-decoration:none ;
+    color:#050505;
+    padding: 1em;
+}
+.right-link a:hover{
+    background-color:#e4e6eb;
+}
+.right-link a:active{
+    background-color:#d8dadf;
+}
+.container{
+    min-height: 40vh;
+    width: 80%;
+    margin: auto;
+    border-radius: 10px;
+    background-color:#ffffff;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    position: relative;
+    margin-top: 5vh;
+}
+.banner{
+    min-height: 20vh;
+    width: 100%;
+    background-color:#e4e6eb;
+    padding: .5em;
+    background-image: url("download.jpg");
+    background-size: contain;
+    background-position: center;
+    position: relative;
+}
+.pro-pic{
+    background-image: url("ponyo.jpg");
+    border:solid 5px #ffffff;
+    border-radius: 50%;
+    width: 20vh;
+    height: 20vh;
+    position: absolute;
+    bottom: -10vh;
+    left: 10vh;
+    z-index: 100;
+    box-shadow: 2px 2px 2px 0px #666666;
+}
+.banner-name{
+    font-size: 2em;
+    color: black;
+    position: absolute;
+    left: 35vh;
+    bottom: -5vh;
+}
+.post-container{
+    margin: 2vh;
+    margin-top: 15vh;
+}
+.post-form{
+    width: 50px;
+    margin: auto;
+}
+#post-area{
+    display: block;
+    resize: none;
+    width: 50%;
+    box-sizing: border-box;
+    margin: 1em auto;
+    padding: 1em;
+    border-radius: 15px;
+}
+#post-button{
+    display: block;
+    width: 30%;
+    margin: auto;
+    background-color: #1877F2;
+}
+.post{
+    padding: 1em;
+    margin: 1em;
+    border-radius: 15px;
+    width: 94%;
+    background-color:#ffffff;
+    color:#050505;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;  
+}
+.post-pic{
+    background-image: url("ponyo.jpg");
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin-right: 2vh;
+}
+.name{
+    font-weight: bold;
+    color:#050505;
+}
+.time{
+    color:#65676b;
+}
+.top{
+    display: flex;
+    flex-direction: row;
+}
+.post-text{
+    padding: 5px 5px;
+    color:#050505;
+}
+.user-posts{
+    background: rgb(0,0,0,0);
+    width: 80%;
+    min-height:40vh;
+    margin: auto;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    margin-top: 5vh;
+}
+.action-btn{
+    border-top: 1px solid;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.btns{
+    margin: 10px 20px;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0);
+    min-width: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    color:#65676b;
+}
+.btns:hover{
+    background-color:#f0f2f5;
+    color:#050505;
+}
+.btn-icon{
+    margin-right: 5px;
+}
+.post-text{
+    font-size: larger;
+    margin: 2vh 0;
+}
+.pfp{
+    border-radius: 50%;
+}
+.logo{
+    background-image: url('facebook.png');
+    background-size: 50%;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-decoration: none;
+}
+.signup-btn{
+    display: block;
+    background-color: #42b72a;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.signup-btn:hover{
+    background-color: #36a420;
+}
